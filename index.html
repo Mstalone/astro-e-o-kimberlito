@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#1b2a49" />
+    <title>Astro e o Kimberlito</title>
+  </head>
+  <body>
+    <!-- O canvas do Three.js é inserido dentro de #game -->
+    <div id="game"></div>
+    <!-- Camada de interface (menus, HUD, pausa) por cima do canvas -->
+    <div id="ui"></div>
+    <!-- Ecrã de carregamento enquanto o WASM do Rapier inicializa -->
+    <div id="loading">A carregar…</div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
